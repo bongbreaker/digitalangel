@@ -1,1 +1,3 @@
-hallo!!!!!!
+𓏲🪽˚. ˖ . ݁ isaiah , genesis ... 
+    , , i block chat sometimes , don't take offense to it
+    ( usually mainly in docks/cafe, i just don't like constant chat spam LOL )
